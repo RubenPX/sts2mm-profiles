@@ -16,8 +16,84 @@
       "folder_name": "BaseLib",
       "mod_id": "BaseLib",
       "enabled": true,
-      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/BaseLib_v3.1.3_95d4b3f3.zip",
-      "bundle_sha256": "95d4b3f38f26ebbe06de057e0aa634ddae336cacd4953dc17e7fc9830c63adb2"
+      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/BaseLib_v3.1.3_9742c1c2.zip",
+      "bundle_sha256": "9742c1c2788611796f83ef69c6d84a7c3c5463c4e74eb6b8d05b24fab5473097"
+    },
+    {
+      "name": "BetterSpire2",
+      "version": "v1.82.3",
+      "source": null,
+      "hash": "bade1c0a8d4d2a410c1af11be0888df43d09f02d8e6226972c9ec7264dfc4526",
+      "files": [
+        "BetterSpire2\\BetterSpire2.dll",
+        "BetterSpire2\\BetterSpire2.json",
+        "BetterSpire2\\BetterSpire2_localization\\deu.lang",
+        "BetterSpire2\\BetterSpire2_localization\\eng.lang",
+        "BetterSpire2\\BetterSpire2_localization\\esp.lang",
+        "BetterSpire2\\BetterSpire2_localization\\fra.lang",
+        "BetterSpire2\\BetterSpire2_localization\\ita.lang",
+        "BetterSpire2\\BetterSpire2_localization\\jpn.lang",
+        "BetterSpire2\\BetterSpire2_localization\\kor.lang",
+        "BetterSpire2\\BetterSpire2_localization\\pol.lang",
+        "BetterSpire2\\BetterSpire2_localization\\ptb.lang",
+        "BetterSpire2\\BetterSpire2_localization\\README.txt",
+        "BetterSpire2\\BetterSpire2_localization\\rus.lang",
+        "BetterSpire2\\BetterSpire2_localization\\spa.lang",
+        "BetterSpire2\\BetterSpire2_localization\\tha.lang",
+        "BetterSpire2\\BetterSpire2_localization\\tur.lang",
+        "BetterSpire2\\BetterSpire2_localization\\zhs.lang"
+      ],
+      "folder_name": "BetterSpire2",
+      "mod_id": "BetterSpire2",
+      "enabled": true,
+      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/BetterSpire2_v1.82.3_c66ad098.zip",
+      "bundle_sha256": "c66ad09846092499a5af483b0d65b8b37e0ed8ea0596e04b6cf5ca71fa9fa48b"
+    },
+    {
+      "name": "Honglu",
+      "version": "0.1.7",
+      "source": null,
+      "hash": "f5ec26fec3747b756d5a9569270ad937c9f5756f3df91aa5384e83f6ae11dc8c",
+      "files": [
+        "Honglu\\Honglu.dll",
+        "Honglu\\Honglu.json",
+        "Honglu\\Honglu.pck"
+      ],
+      "folder_name": "Honglu",
+      "mod_id": "Honglu",
+      "enabled": true,
+      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/Honglu_v0.1.7_5881b8b9.zip",
+      "bundle_sha256": "5881b8b906553c1905ca17b2ce3ccab7f4ff66de16b70488dd05e58140dc63cf"
+    },
+    {
+      "name": "Ryoshu",
+      "version": "0.3.3.beta",
+      "source": null,
+      "hash": "997bc7474d25c0dea577960c37bb9f46e24fbcb2bf79ff203ce4d54122e6c5c6",
+      "files": [
+        "Ryoshu\\Ryoshu.dll",
+        "Ryoshu\\Ryoshu.json",
+        "Ryoshu\\Ryoshu.pck"
+      ],
+      "folder_name": "Ryoshu",
+      "mod_id": "Ryoshu",
+      "enabled": true,
+      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/Ryoshu_v0.3.3.beta_57ee6b2a.zip",
+      "bundle_sha256": "57ee6b2ac91a7cabac355bf1e8f8a5186ec9aa12146d56a2202790d84e21a823"
+    },
+    {
+      "name": "ZSproject",
+      "version": "unknown",
+      "source": null,
+      "hash": "1592610de03e890c2d3d80cc793571f26559784b244973ef2bd88aa2a301a7db",
+      "files": [
+        "ZSproject\\ZSproject.dll",
+        "ZSproject\\ZSproject.pck"
+      ],
+      "folder_name": "ZSproject",
+      "enabled": true,
+      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/ZSproject_vunknown_a45dbb67.zip",
+      "bundle_sha256": "a45dbb67997fafd56157669e55531e90877fea1ef86e2aec48a6246bbde49adf"
     },
     {
       "name": "皮皮统计: Skada",
@@ -32,8 +108,8 @@
       "folder_name": "DamageMeter",
       "mod_id": "DamageMeter",
       "enabled": true,
-      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/__Skada_v1.14.4_373a3ed6.zip",
-      "bundle_sha256": "373a3ed646cbad57d64603d512dc6450c3eebd66b557085c9a27793162699564"
+      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/__Skada_v1.14.4_07fe3810.zip",
+      "bundle_sha256": "07fe381006ff2f8eaa89f5a839bb67d90f6fe19ecbd24f0b47bd8d5a9a0cf78d"
     },
     {
       "name": "皮皮配置: ModConfig",
@@ -48,11 +124,11 @@
       "folder_name": "ModConfig",
       "mod_id": "ModConfig",
       "enabled": true,
-      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/__ModConfig_v0.2.3_618ee850.zip",
-      "bundle_sha256": "618ee850075e2d7565de463ff03e72d3661cff2fc62a44ab332dc484b9a0a088"
+      "bundle_url": "https://github.com/RubenPX/sts2mm-profiles/releases/download/bundles/__ModConfig_v0.2.3_046ac815.zip",
+      "bundle_sha256": "046ac8159c43510b15dd55a559211e41b40431437abeb14046a50687e72c03ed"
     }
   ],
   "created_at": "2026-05-21T17:24:13.207651500Z",
-  "updated_at": "2026-05-21T17:39:10.508551200Z",
-  "public": false
+  "updated_at": "2026-05-22T19:25:51.507662500Z",
+  "public": true
 }
